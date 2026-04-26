@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="@string/cat_input">
+        <ListPreference
+            app:key="input_mode"
+            app:title="@string/pref_input_mode"
+            app:entries="@array/input_modes"
+            app:entryValues="@array/input_mode_values"
+            app:defaultValue="TELEX"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/cat_layout">
+        <SwitchPreferenceCompat
+            app:key="number_row"
+            app:title="@string/pref_number_row"
+            app:defaultValue="false" />
+        <SeekBarPreference
+            app:key="keyboard_height_dp"
+            app:title="@string/pref_keyboard_height"
+            android:max="320"
+            app:min="180"
+            app:defaultValue="240"
+            app:showSeekBarValue="true" />
+        <SeekBarPreference
+            app:key="key_radius_dp"
+            app:title="@string/pref_key_radius"
+            android:max="24"
+            app:min="0"
+            app:defaultValue="8"
+            app:showSeekBarValue="true" />
+        <SwitchPreferenceCompat
+            app:key="key_border"
+            app:title="@string/pref_key_border"
+            app:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/cat_theme">
+        <ListPreference
+            app:key="theme"
+            app:title="@string/pref_theme"
+            app:entries="@array/themes"
+            app:entryValues="@array/theme_values"
+            app:defaultValue="auto"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/cat_interaction">
+        <SwitchPreferenceCompat
+            app:key="haptic_feedback"
+            app:title="@string/pref_haptic"
+            app:defaultValue="true" />
+        <SwitchPreferenceCompat
+            app:key="popup_preview"
+            app:title="@string/pref_popup"
+            app:defaultValue="true" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

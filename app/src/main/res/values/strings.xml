@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShinKeyboard</string>
+    <string name="ime_label">ShinKeyboard (Vietnamese)</string>
+
+    <string name="title_settings">Settings</string>
+    <string name="title_sticker_studio">Sticker Studio</string>
+
+    <!-- Onboarding -->
+    <string name="onb_title">ShinKeyboard</string>
+    <string name="onb_tagline">Vietnamese typing · Stickers · Privacy first</string>
+    <string name="onb_privacy">This keyboard does not collect or transmit any user data.</string>
+    <string name="onb_step1">1. Enable in Settings</string>
+    <string name="onb_step2">2. Set as active keyboard</string>
+    <string name="onb_step3">3. Customise to taste</string>
+    <string name="btn_enable">Open IME settings</string>
+    <string name="btn_pick">Choose keyboard</string>
+    <string name="btn_settings">Open settings</string>
+    <string name="btn_stickers">Sticker studio</string>
+    <string name="btn_dismiss">Done</string>
+
+    <!-- Settings -->
+    <string name="cat_input">Input</string>
+    <string name="cat_layout">Layout</string>
+    <string name="cat_theme">Theme</string>
+    <string name="cat_interaction">Interaction</string>
+
+    <string name="pref_input_mode">Vietnamese mode</string>
+    <string name="pref_number_row">Show number row</string>
+    <string name="pref_keyboard_height">Keyboard height (dp)</string>
+    <string name="pref_key_radius">Key corner radius (dp)</string>
+    <string name="pref_key_border">Show key border</string>
+    <string name="pref_theme">Theme</string>
+    <string name="pref_haptic">Haptic feedback</string>
+    <string name="pref_popup">Show popup preview on key press</string>
+
+    <!-- Sticker studio -->
+    <string name="studio_pick">Pick image</string>
+    <string name="studio_save">Save sticker</string>
+    <string name="processing_image">Processing image…</string>
+    <string name="preview_ready">Preview ready. Tap save.</string>
+    <string name="processing_failed">Processing failed: %1$s</string>
+    <string name="sticker_saved">Saved %1$s</string>
+
+    <!-- Clipboard -->
+    <string name="clipboard_clear">Clear</string>
+    <string name="clipboard_empty">Nothing copied yet</string>
+
+    <!-- Sticker panel -->
+    <string name="sticker_create">+ New sticker</string>
+
+    <!-- Generic -->
+    <string name="close">Close</string>
+    <string name="delete">Delete</string>
+</resources>

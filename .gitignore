@@ -1,0 +1,22 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+*.apk
+*.aab
+/app/build/
+**/build/
+.kotlin/
+
+# Android model binaries are large; contributors fetch them via scripts/fetch_models.sh
+app/src/main/assets/models/*.nb
+app/src/main/assets/models/*.txt
+
+# Environment
+.env
